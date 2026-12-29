@@ -2,7 +2,15 @@ h1, h2, h3, h4, h5, h6 {
     color: #840000 !important;
 }
 
+.card:hover {
+    border-color:#840000;
+}
 
+.social-icon {
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+}
 
 .bi-custom {
     display: inline-block;
